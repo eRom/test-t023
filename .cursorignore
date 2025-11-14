@@ -1,0 +1,15 @@
+# Fichiers et dossiers à ignorer (même format que .gitignore)
+
+node_modules/
+.env
+.env.local
+dist/
+build/
+.next/
+out/
+coverage/
+*.log
+.DS_Store
+.git/
+.vscode/
+.idea/
